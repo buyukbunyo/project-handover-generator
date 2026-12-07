@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "project-handover-generator"
+version = "0.1.0"
+description = "Generate evidence-based software handover reports from structured local JSON."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+classifiers = ["Programming Language :: Python :: 3", "Operating System :: OS Independent"]
+dependencies = []
+
+[project.scripts]
+phg = "project_handover_generator.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

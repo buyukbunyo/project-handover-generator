@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "project": {
+    "name": "Sample Inventory API",
+    "version": "0.1.0",
+    "owner": "Example Team"
+  },
+  "summary": "Synthetic example of a software delivery report; not a real deployment.",
+  "architecture": [
+    "Python service with SQLite for local data storage."
+  ],
+  "deployment": [
+    "Install the package in an isolated Python environment."
+  ],
+  "operations": [
+    "Back up the database before upgrades."
+  ],
+  "limitations": [
+    "No production environment was tested."
+  ],
+  "next_steps": [
+    "Review deployment requirements with the receiving team."
+  ],
+  "checks": [
+    {
+      "name": "Example unit tests",
+      "status": "PASS",
+      "evidence": "Synthetic example: 8 of 8 tests passed."
+    },
+    {
+      "name": "Production deployment",
+      "status": "PENDING",
+      "evidence": "Not attempted in this fictional example."
+    }
+  ],
+  "check_summary": {
+    "status": "PARTIAL",
+    "counts": {
+      "PASS": 1,
+      "PARTIAL": 0,
+      "FAIL": 0,
+      "PENDING": 1,
+      "NOT_APPLICABLE": 0
+    }
+  }
+}
